@@ -314,7 +314,11 @@
         .media-cell-3 img { max-width: 100%; max-height: 112px; width: auto; height: auto; display: block; margin: 0 auto 5px auto; border-radius: 6px; }
         .battery-title { font-size: 9pt; font-weight: 800; color: var(--emerald-dark); }
 
+        .media-row-2 { display: table; width: 100%; table-layout: fixed; border-spacing: 10px 0; margin: 8px -10px; break-inside: avoid; page-break-inside: avoid; }
         .media-cell-2 { display: table-cell; width: 50%; vertical-align: top; background: #ffffff; border: 1.5px solid var(--border); border-radius: 10px; padding: 8px; text-align: center; }
+        .media-row-2.equal-row { display: flex; align-items: stretch; gap: 10px; margin: 8px 0; }
+        .media-row-2.equal-row > .media-cell-2 { flex: 1 1 0; width: auto; display: flex; flex-direction: column; justify-content: space-between; }
+        .media-row-2.equal-row > .media-cell-2 .figure-caption { margin-top: auto; padding-top: 6px; }
         .media-cell-2.preferred-frame { border-color: var(--emerald); background: #f8fcfb; }
         .media-cell-2.danger-frame { border-color: var(--danger-border); background: #fffafa; }
 
@@ -1193,6 +1197,7 @@
                 </ul>
             </div>
 
+
             <div class="figure-card" style="margin-top: 8px;">
                 <svg class="svg-diagram" viewBox="0 0 680 142" style="max-height: 135px;" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ركائز الرعاية والترشيد اليومية في المسجد">
                     <rect x="2" y="2" width="676" height="138" rx="12" fill="#faf8f3" stroke="#e7d5a8" stroke-width="1.3"/>
@@ -1224,6 +1229,49 @@
                 </svg>
                 <div class="figure-caption">شكل (2): خلاصة بصرية لركائز النظافة اليومية ورعاية الأوقاف وترشيد الموارد في المسجد</div>
             </div>
+
+            <div class="keep-together">
+                <h3 class="sec-title">5. ضوابط قبول الأوقاف وشروطها وترقيمها وختمها وفحصها</h3>
+                <p>لضمان سلامة الأوقاف المودعة أو المهدى بها للمسجد، ومنع تكدّس الأغراض غير المناسبة أو المجهولة أو التالفة، تُطبَّق الإجراءات والضوابط التالية على كل وقفٍ أو عهدة تُعرض على المسجد:</p>
+
+                <div class="card">
+                    <h4 class="sub-title" style="margin-top: 0;">أ. شروط وضوابط قبول الأوقاف:</h4>
+                    <ul class="styled-list" style="margin-bottom: 0;">
+                        <li><strong>الحاجة الفعلية والملاءمة للمسجد:</strong> يُشترط أن يكون الوقف مما يحتاج إليه المسجد فعلياً ويتناسب مع مساحته ومرافقه وطبيعة استخدامه (مثل المصاحف، الكراسي، السجاد، أو المستلزمات التشغيلية المعتمدة)، وأن يُرفض بلطف ولباقة ما يثقل المسجد أو يضيّق على المصلين أو لا توجد له حاجة أو مكان مناسب.</li>
+                        <li><strong>سلامة الحالة الفنية والشرعية:</strong> أن يكون الوقف سليم المنفعة ومباحاً شرعاً، وخالياً من العيوب الخطيرة أو التلف الذي يجعل صيانته مكلفةً أكثر من نفعه، مع تجنّب قبول الأشياء المستهلكة جداً أو غير الآمنة.</li>
+                        <li><strong>الاعتماد الإداري وتوثيق البيانات:</strong> لا يُقبل وقفٌ ذو قيمة أو أثر تنظيمي إلا بموافقة إدارة المسجد أو اللجنة الإدارية، مع تدوين نوع العين، وعددها، وتاريخ استلامها، واسم الواقف أو الجهة إن رغبت في التوثيق.</li>
+                    </ul>
+                </div>
+
+                <div class="callout">
+                    <h4 class="sub-title" style="margin-top: 0;">ب. فحص الوقف قبل القبول وبعده:</h4>
+                    <ul class="styled-list" style="margin-bottom: 0;">
+                        <li><strong>الفحص الأولي قبل الاستلام:</strong> فحص العين ظاهرياً وفنياً للتأكد من خلوّها من الكسور، أو الرطوبة، أو التمزق، أو الأعطال الكهربائية، أو الشروخ، ومطابقتها للمواصفات المعتمدة (مثل درجة لون الإنارة أو نوع القاعدة أو سلامة التوصيلات).</li>
+                        <li><strong>الفحص الدوري بعد الإدخال:</strong> إدراج الأوقاف المقبولة ضمن الجرد والفحص الدوري للمسجد للتأكد من استمرار صلاحيتها وثباتها وسلامة استخدامها.</li>
+                    </ul>
+                </div>
+
+                <div class="media-row-2 equal-row">
+                    <div class="media-cell-2 preferred-frame">
+                        <img src="image_933421.png" alt="نموذج ترقيم الوقف وملصق العهدة" style="max-height: 150px; width: auto; max-width: 100%; display: block; margin: auto; border-radius: 6px;" onerror="this.style.display='none'">
+                        <div class="figure-caption">شكل (3-أ): نموذج ترقيم الوقف وتحديد عهدته</div>
+                    </div>
+                    <div class="media-cell-2">
+                        <img src="image_933781.png" alt="نموذج ختم الوقف لله تعالى" style="max-height: 150px; width: auto; max-width: 100%; display: block; margin: auto; border-radius: 6px;" onerror="this.style.display='none'">
+                        <div class="figure-caption">شكل (3-ب): نموذج استرشادي لختم الوقف («وقف لله تعالى»)</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4 class="sub-title" style="margin-top: 0;">ج. ترقيم الأوقاف وختمها وتثبيت صفة الوقف:</h4>
+                    <ul class="styled-list" style="margin-bottom: 0;">
+                        <li><strong>الترقيم التسلسلي:</strong> يُمنح كل صنفٍ أو قطعةٍ وقفية رقماً تسلسلياً واضحاً يسهل حصرها ومتابعتها وجردها دون التباس أو تكرار.</li>
+                        <li><strong>الختم والوسم الواضح:</strong> تُختم أو تُوسم الأوقاف بوضوح بعبارة تفيد الوقفية (مثل: <strong>«وقف لله تعالى»</strong> أو اسم وقف المسجد ورقمه)، في موضعٍ ظاهرٍ لا يشوّه المظهر ولا يزول بسهولة مع الاستعمال العادي، مع مراعاة تعظيم المصاحف وعدم ختمها بختمٍ يسيء إليها أو يطمس حروفها.</li>
+                        <li><strong>إشعار استلام الوقف وتخصيصه:</strong> عند الحاجة لإعلان أو توثيق استلام وقفٍ أو تجهيزٍ للمسجد، يُوضَّح أن الأصل في الدليل مستفادٌ من نموذج عملي سابق أُعدّ في <strong>أمانة العاصمة اليمنية صنعاء</strong> ثم جرى تعميمه، ويُخصّص لكل مسجد وفق نظامه الداخلي.</li>
+                    </ul>
+                </div>
+            </div>
+
             <div class="screen-footer">— الفصل الثالث —</div>
         </section>
 
